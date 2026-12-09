@@ -32,3 +32,9 @@ A polished grocery-list app built with HTML, CSS, and JavaScript.
 A focused flashcard study app built with TypeScript and Vite.
 
 [View the project](./projects/claritycards/)
+
+### IdeaStack
+
+A lightweight content-idea board built with React and Vite.
+
+[View the project](./projects/ideastack/)

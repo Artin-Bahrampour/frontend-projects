@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><title>Tempo</title><link rel="stylesheet" href="styles.css"/></head>
+<body>
+  <main class="shell">
+    <header><a class="brand" href="#">tempo<span>.</span></a><p>your focus, on purpose</p></header>
+    <section class="hero"><div><p class="eyebrow">DEEP WORK TIMER</p><h1>Make room for<br/><em>what matters.</em></h1></div><div class="today"><span>SESSION GOAL</span><strong id="goal-count">0 / 4</strong><small>focus sessions today</small></div></section>
+    <section class="timer-card">
+      <div class="mode"><button class="active" data-minutes="25">Focus</button><button data-minutes="5">Break</button><button data-minutes="15">Long break</button></div>
+      <div class="clock" id="clock">25:00</div>
+      <p id="status">Ready when you are.</p>
+      <div class="controls"><button id="start" class="start">Start focus</button><button id="reset" class="reset">Reset</button></div>
+    </section>
+    <section class="notes"><div><p class="eyebrow">TODAY'S INTENTION</p><textarea id="intention" placeholder="What deserves your full attention?"></textarea></div><aside><p class="eyebrow">RITUAL</p><p>Put your phone away. Pick one task. Let the timer protect the work.</p></aside></section>
+  </main><script src="app.js"></script>
+</body></html>

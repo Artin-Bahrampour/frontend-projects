@@ -38,3 +38,9 @@ A focused flashcard study app built with TypeScript and Vite.
 A lightweight content-idea board built with React and Vite.
 
 [View the project](./projects/ideastack/)
+
+### Tempo
+
+A calm, browser-based focus timer built with HTML, CSS, and JavaScript.
+
+[View the project](./projects/tempo/)
